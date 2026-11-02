@@ -27,7 +27,7 @@ window.DATA = {
   // level: szavas szint. share: a nyelv aránya a GitHub-repóim kódjában (%), null = nem mérhető
   skills: [
     { name: 'JavaScript', level: { hu: 'Fő nyelv', en: 'Main language' }, share: 55 },
-    { name: 'HTML', level: { hu: 'Napi használat', en: 'Daily use' }, share: 11 },
+    { name: 'HTML', level: { hu: 'Napi használat', en: 'Daily use' }, share: 12 },
     { name: 'CSS', level: { hu: 'Napi használat', en: 'Daily use' }, share: 6 },
     { name: 'Java', level: { hu: 'Magabiztos', en: 'Confident' }, share: 11 },
     { name: 'C#', level: { hu: 'Magabiztos', en: 'Confident' }, share: 11 },
